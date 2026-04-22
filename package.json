@@ -1,0 +1,57 @@
+{
+  "name": "playwrightHybrid",
+  "version": "1.0.0",
+  "description": "Playwright Framework : Unified automation framework for Web, Mobile, API & Load testing in JavaScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test --headed --config=playwright.config.js",
+    "test:local": "cross-env NODE_ENV='local' npm run test",
+    "test:dev": "cross-env NODE_ENV='dev' npm run test",
+    "test:sit": "cross-env NODE_ENV='sit' npm run test",
+    "test:headed": "npx playwright test --headed --config=playwright.config.js",
+    "test:chromium": "npx playwright test --project=chromium --config=playwright.config.js",
+    "test:firefox": "npx playwright test --project=firefox --config=playwright.config.js",
+    "test:webkit": "npx playwright test --project=webkit --config=playwright.config.js",
+    "test:mobile": "npx playwright test --project=mobile-chrome --config=playwright.config.js",
+    "test:api": "npx playwright test tests/api --config=playwright.config.js",
+    "test:debug": "npx playwright test --debug --config=playwright.config.js",
+    "test:ui-mode": "npx playwright test --ui --config=playwright.config.js",
+    "test:report": "npx playwright show-report",
+    "install:deps": "npx playwright install --with-deps",
+    "codegen": "npx playwright codegen",
+    "sanity": "npx playwright test --grep @Sanity --config=playwright.config.js",
+    "smoke": "npx playwright test --grep @Smoke --config=playwright.config.js",
+    "api": "npx playwright test --grep @Api --config=playwright.config.js",
+    "regression": "npx playwright test --grep @Regression --config=playwright.config.js",
+    "format": "prettier --write \"**/*.{js,json,md}\"",
+    "prepare": "husky"
+  },
+  "keywords": [
+    "playwright",
+    "javascript",
+    "testing",
+    "automation",
+    "e2e",
+    "cross-browser",
+    "page-object-model"
+  ],
+  "author": "Muhammad Saad Razzaq",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.5.0",
+    "eslint": "^9.38.0",
+    "husky": "^9.0.11",
+    "prettier": "3.6.2"
+  },
+  "dependencies": {
+    "ajv": "^8.12.0",
+    "appium": "^2.4.1",
+    "joi": "^17.13.3",
+    "moment": "^2.30.1",
+    "ssh2": "^1.16.0",
+    "winston": "^3.11.0",
+    "zod": "^3.24.2"
+  }
+}
